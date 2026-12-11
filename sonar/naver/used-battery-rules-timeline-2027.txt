@@ -53,7 +53,23 @@ ARC Current가 10월에 두 차례 짚었던 공백, 즉 성능평가 등급 기
 
 이번 발표로 사용후 배터리 제도의 남은 조각들에 날짜가 붙었습니다. ARC Current는 하위법령 입법예고와 운송·보관 공동 고시안이 공개되면 평가 조건의 고정 범위, 등급 경계, 충전상태 30% 조정의 책임 주체와 비용 부담을 원문으로 확인할 예정입니다. 재정경제부는 2027년 1분기에 4차 대책을 내겠다고 밝혔습니다.
 
-* 이 글의 원문과 근거 자료 목록은 ARC Current에서 볼 수 있습니다: https://current.arc.ai.kr/ko/posts/used-battery-rules-timeline-2027/
+참고: [인더스트리뉴스] "정부, 사용후 배터리 유통기준 정비… 광양 세풍산단 850억원 투자 지원" (2026.12.9) https://www.industrynews.co.kr/news/articleView.html?idxno=91168
+
+참고: [더파워] "사용후 배터리 재활용 지원 강화…바이오 원료 정부 인증제 도입" (2026.12.9) https://www.thepowernews.co.kr/view.php?ud=202612090942147266de3f0aa1be_7
+
+참고: [아시아경제] "'사용후 배터리' 민관 유통·재사용 체계 정비...16.4조 현장투자도 촉진" (2026.12.9) https://view.asiae.co.kr/article/2026120908104469608
+
+참고: [환경일보] "정부, 현장중심 기업투자·혁신 지원방안 발표" (2026.12.9) https://www.hkbs.co.kr/news/articleView.html?idxno=840691
+
+참고: [뉴시스] "고장 나면 새로 사야 했던 가전…수리 쉽도록 제품기준 만든다" (2026.12.9) https://nwww.newsis.com/view/NISX20261208_0003900366
+
+참고: [서울신문] "스마트폰 배터리 직접 교체 쉽게하고 진료기록은 5년치 활용한다" (2026.12.9) https://seoul.co.kr/news/economy/2026/12/09/20261209500010
+
+참고: [파이낸셜뉴스] "국토부 "전기차 배터리만 따로 리스"…자동차관리법 개정 속도" (2026.11.20) https://www.fnnews.com/news/202611191909293736
+
+원문: ARC Current https://current.arc.ai.kr/ko/posts/used-battery-rules-timeline-2027/
+
+영문판: https://current.arc.ai.kr/en/posts/used-battery-rules-timeline-2027/
 
 [네이버 태그]
 사용후배터리, 배터리재사용, 사용후배터리법, 배터리성능평가, 폐배터리운송, 거점수거센터, 폐배터리, 전기차배터리
