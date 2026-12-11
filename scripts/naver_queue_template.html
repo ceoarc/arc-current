@@ -100,6 +100,7 @@ async function copyRich(html,text){
 async function copyText(text){try{await navigator.clipboard.writeText(text);return true}catch(e){}const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(ta);return ok}
 function render(){
   const list=document.getElementById('list');list.innerHTML='';
+  if(!posts.length){list.innerHTML='<div class="card"><div>네이버 미게시 글이 없습니다. 다음 Sonar 회차에 새 글이 나오면 여기에 추가됩니다.</div></div>'}
   let done=0;
   posts.forEach((p,i)=>{
     const s=st(p.slug);if(s.done)done++;
