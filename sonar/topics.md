@@ -46,7 +46,7 @@ UL 9540A는 인증이 아니라 시험방법이다: ESS 안전 문서에서 자�
 메모: (2026-08-25 추가, 2026-10-06 주제 변경) 원래 주제였던 "재제조사업자 이중등록 여부"는 조문 확인으로 전제가 해소됨. 사용후 배터리의 관리 및 산업육성에 관한 법률(법률 제21683호, 2026.5.26 공포, 2027.5.27 시행, 재제조 관련 조항은 2027.7.1 시행, 산업통상부 소관) 원문 확인 결과: 산업통상부 등록 대상은 유통사업자(제6조)·재사용사업자(제10조)뿐이고, 재제조사업자는 전기차 배터리의 경우 자동차관리법 제35조의15 부품제작자등 등록자로(제2조제4호), 재활용사업자는 폐기물관리법 폐기물처리업 허가자로(제2조제6호) 정의돼 별도 등록이 없음. 전안법 KC 10031을 흡수·갈음하는 조항 없음, 부칙에 다른 법률 개정 없음. 제4조는 다른 법률의 특별규정 우선. EV 배터리 성능평가·재제조 탑재 제품 안전검사는 자동차관리법에 따르도록 준거(제14조②, 제15조②, 제16조②). 이 법이 새로 둔 것: 기타에너지저장장치배터리 성능평가(제14조③, 산업통상부), 재사용·재제조 탑재 안전검사대상제품(대통령령 지정)의 유통 전 안전검사(제15조)와 3년 주기 정기 안전검사(제16조), 재사용사업자 공제·보험 의무(제13조). 미확정: 제15조①·제16조① 단서의 "개별 법률에 따라 상응하는 검사" 간주에 KC 10031이 해당하는지, 안전검사대상제품 범위, 등록 기준(대통령령). "통합법" 호칭은 2024.7.10 관계부처 합동 발표의 "통합법안"에서 시작됐고 당시에도 세부 운영은 개별법·공동고시로 둔다는 구상이었음. 확정 법률 문언에 "통합"은 없고 공식 약칭은 "사용후배터리법". 하위법령 입법예고는 2026-10-06 기준 확인되지 않음(국민참여입법센터 직접 확인 필요). 2026-12-11 재확인: 웹 검색 범위에서 시행령·시행규칙 입법예고 공고나 보도 없음(국민참여입법센터 직접 검색은 이번 회차 환경에서 불가). 12월 9일 정부 3차 지원방안은 등급 기준·운송보관 공동고시 시점을 2027년 상반기로 제시(해당 뉴스 글 참조). 글 작성 시 용어 정리 글의 유통 전 안전검사·성능평가 항목, KC 10031 글, 재사용 사업 검토 순서 글에 링크로 보완할 것.
 상태: 완료
 주소: https://current.arc.ai.kr/ko/posts/used-battery-act-relation-to-existing-certifications/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512293045
 KC 62619·KC 10031과 KS C IEC 62933의 관계: 구성품 안전기준과 ESS 시스템 표준의 층위
 유형: 기준 해설
 메모: 셀·모듈 단위와 시스템 단위의 구분, 중복 적용 여부가 실무에서 자주 혼동되는 지점. 확인 결과: 전안법 안전기준 목록(운용요령 별표25)에서 KC 62933 번호는 확인되지 않았고, 62933은 KS 번호(KS C IEC 62933-5-2)다.
@@ -102,19 +102,19 @@ Sonar로 게시한 뉴스 글의 게시 기록. 위 주제 대장(지식형 글)
 한국환경공단, 사용후 배터리 초저온 동결 안전 운송·보관 실증사업 착수
 게시일: 2026-07-30
 주소: https://current.arc.ai.kr/ko/posts/keco-cryogenic-battery-transport-pilot/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512286461
 위카모빌리티·소프트베리·퓨처렉스, 진단·충전·재제조 잇는 'K-EV 얼라이언스' 출범
 게시일: 2026-08-06
 주소: https://current.arc.ai.kr/ko/posts/k-ev-alliance-battery-remanufacturing/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512288436
 중앙대, 열폭주 늦추고 흡수까지 하는 바이오 기반 배터리 열관리 복합소재 개발
 게시일: 2026-08-06
 주소: https://current.arc.ai.kr/ko/posts/cau-thermal-management-composite-material/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512276308
 구미시, 이차전지TF 가동…배터리 재사용·재활용 전주기 생태계 조성 추진
 게시일: 2026-08-06
 주소: https://current.arc.ai.kr/ko/posts/gumi-secondary-battery-taskforce-testbed/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512279541
 산업통상자원부·기후에너지환경부, 사용후 배터리 이력관리·인증 통합 위해 협약
 게시일: 2026-08-13
 주소: https://current.arc.ai.kr/ko/posts/used-battery-ministry-integration-mou/
@@ -122,11 +122,11 @@ Sonar로 게시한 뉴스 글의 게시 기록. 위 주제 대장(지식형 글)
 미국 AI 데이터센터, 사용후 EV 배터리로 전력 공백 메운다
 게시일: 2026-08-14
 주소: https://current.arc.ai.kr/ko/posts/used-ev-batteries-ai-data-center-power/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512290037
 K-BATTERY SHOW 2026, 해체부터 용도 전환까지 하드웨어로 이어 보인 사용후 배터리
 게시일: 2026-08-25
 주소: https://current.arc.ai.kr/ko/posts/k-battery-show-2026-hardware-reuse/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512291069
 SOH 공개 의무화가 만드는 유럽의 배터리 진단 시장
 게시일: 2026-09-01
 주소: https://current.arc.ai.kr/ko/posts/eu-soh-disclosure-diagnostic-market/
@@ -134,7 +134,7 @@ SOH 공개 의무화가 만드는 유럽의 배터리 진단 시장
 재사용전지 안전성검사기관, 모듈 지정은 늘고 시스템 지정은 2년째 그대로
 게시일: 2026-09-09
 주소: https://current.arc.ai.kr/ko/posts/reused-battery-inspection-body-2026-3/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512292230
 사용후 배터리 ESS, 국내 충전소 연계 실증과 해외 3사의 서로 다른 단계
 게시일: 2026-09-16
 주소: https://current.arc.ai.kr/ko/posts/second-life-ess-pilot-and-overseas-stages/
@@ -146,8 +146,8 @@ SOH 공개 의무화가 만드는 유럽의 배터리 진단 시장
 사용후 배터리 평가 시설, 포항·구미에 연이어 개소…판정 기준은 아직
 게시일: 2026-10-29
 주소: https://current.arc.ai.kr/ko/posts/gyeongbuk-battery-assessment-centers-before-rules/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512293776
 정부, 사용후 배터리 성능평가·운송 기준 일정 제시…등급 기준은 2027년 상반기, 입법예고는 아직
 게시일: 2026-12-11
 주소: https://current.arc.ai.kr/ko/posts/used-battery-rules-timeline-2027/
-네이버 주소: (미게시)
+네이버 주소: https://blog.naver.com/arccurrent/224512294952
