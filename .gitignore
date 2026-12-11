@@ -7,3 +7,4 @@ sonar/candidates/
 sonar/seen.json
 
 .agents/
+build/
