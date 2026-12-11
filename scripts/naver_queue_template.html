@@ -50,7 +50,7 @@ textarea{width:100%;min-height:120px;font:13px/1.5 ui-monospace,Menlo,monospace;
 <ol>
 <li>"에디터 열기"로 네이버 글쓰기 창을 연다 (로그인 상태의 브라우저에서).</li>
 <li>"제목 복사" → 제목란에 붙여넣기. "본문 복사" → 본문에 붙여넣기 (소제목은 굵게, 문단과 참고 항목 사이는 한 줄씩 띄어 들어간다. 별표·더하기 같은 강조 기호는 들어가지 않는다). "제목+본문 복사"는 제목, 빈 줄, 본문 순서로 한 번에 복사한다. 썸네일은 "썸네일 열기"에서 이미지를 저장해 본문 맨 위에 넣는다.</li>
-<li>"태그 복사" → 발행 창의 태그란에 붙여넣기. 카테고리를 고르고 발행.</li>
+<li>"태그 복사" → 발행 창의 태그란에 붙여넣기 (#키워드 #키워드 형식). 카테고리를 고르고 발행.</li>
 <li>발행된 글 주소를 아래 칸에 붙여넣고 완료 체크. 모두 끝나면 맨 아래 "대장 기록 복사"로 사이러스에게 주소 목록을 보내면 topics.md를 갱신한다.</li>
 </ol>
 </div>
@@ -112,11 +112,11 @@ function render(){
     <div class="btns"><a class="lnk" href="${EDITOR}" target="_blank" rel="noopener">에디터 열기</a><button data-act="title">제목 복사</button><button data-act="body" class="primary">본문 복사</button><button data-act="all">제목+본문 복사</button><button data-act="tags">태그 복사</button><a class="lnk" href="${p.cover}" target="_blank" rel="noopener">썸네일 열기</a><a class="lnk" href="${p.arc}" target="_blank" rel="noopener">원문 보기</a></div>
     ${refHtml}
     <div class="row"><label for="url-${p.slug}">발행된 네이버 주소</label><input type="url" id="url-${p.slug}" placeholder="https://blog.naver.com/arccurrent/…" value="${esc(s.url||'')}"><label><input type="checkbox" id="done-${p.slug}" ${s.done?'checked':''}> 완료</label></div>
-    <details><summary>본문 미리보기 · 태그: ${esc(p.tags.join(', '))}</summary><div class="preview">${prev}</div></details>`;
+    <details><summary>본문 미리보기 · 태그: ${esc(p.tags.map(x=>'#'+x.replace(/^#/,'')).join(' '))}</summary><div class="preview">${prev}</div></details>`;
     card.querySelector('[data-act=title]').onclick=async()=>{toast(await copyText(clean(p.title))?'제목을 복사했습니다':'복사 실패: 제목을 직접 선택해 복사하세요')};
     card.querySelector('[data-act=all]').onclick=async()=>{const b=bodyParts(p,true);toast(await copyRich(b.html,b.text)?'제목과 본문을 복사했습니다':'복사 실패: 미리보기에서 직접 선택해 복사하세요')};
     card.querySelector('[data-act=body]').onclick=async()=>{const b=bodyParts(p,false);toast(await copyRich(b.html,b.text)?'본문을 복사했습니다 (소제목 굵게 포함)':'복사 실패: 미리보기에서 직접 선택해 복사하세요')};
-    card.querySelector('[data-act=tags]').onclick=async()=>{toast(await copyText(p.tags.join(', '))?'태그를 복사했습니다':'복사 실패')};
+    card.querySelector('[data-act=tags]').onclick=async()=>{toast(await copyText(p.tags.map(x=>'#'+x.replace(/^#/,'')).join(' '))?'태그를 복사했습니다 (#키워드 형식)':'복사 실패')};
     card.querySelector('#url-'+p.slug).oninput=e=>{s.url=e.target.value.trim();save();refreshRefs()};
     card.querySelector('#done-'+p.slug).onchange=e=>{s.done=e.target.checked;save();render()};
     list.appendChild(card);
