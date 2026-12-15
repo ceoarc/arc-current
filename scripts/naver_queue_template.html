@@ -73,6 +73,7 @@ function st(slug){return state[slug]||(state[slug]={url:'',done:false})}
 function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function refUrl(slug){const u=(st(slug).url||'').trim();return u||null}
 function byslug(s){return posts.find(p=>p.slug===s)}
+function refFallback(b){const t=byslug(b.slug);return t?t.arc:(b.arc||'')}
 function clean(s){return s.replace(/\*\*|\+\+/g,'').replace(/^[■*]\s*/,'').trim()}
 function bodyParts(p,withTitle){
   const htmlParts=[],txtParts=[];
@@ -80,7 +81,7 @@ function bodyParts(p,withTitle){
   if(withTitle){push(clean(p.title),true)}
   p.blocks.forEach(b=>{
     let text=b.text;
-    if(b.t==='ref'){const u=refUrl(b.slug)||byslug(b.slug).arc;text=b.text+' '+u}
+    if(b.t==='ref'){const u=refUrl(b.slug)||refFallback(b);text=b.text+' '+u}
     push(clean(text),b.t==='h');
   });
   return {html:htmlParts.join(''),text:txtParts.join('\n\n')};
@@ -108,7 +109,7 @@ function render(){
     const refs=p.blocks.filter(b=>b.t==='ref');
     let refHtml='';
     if(refs.length){refHtml='<div class="refs">관련 글 링크: '+refs.map(r=>{const u=refUrl(r.slug);const n=posts.findIndex(x=>x.slug===r.slug)+1;return u?('<span>'+n+'번 글 → 네이버 주소 사용</span>'):('<span class="miss">'+n+'번 글의 네이버 주소가 비어 있어 ARC Current 주소로 대신 넣습니다</span>')}).join(' · ')+'</div>'}
-    const prev=p.blocks.map(b=>{let t=b.text;if(b.t==='ref'){t=b.text+' '+(refUrl(b.slug)||byslug(b.slug).arc)}return '<p class="'+(b.t==='h'?'h':'')+'">'+esc(clean(t))+'</p>'}).join('');
+    const prev=p.blocks.map(b=>{let t=b.text;if(b.t==='ref'){t=b.text+' '+(refUrl(b.slug)||refFallback(b))}return '<p class="'+(b.t==='h'?'h':'')+'">'+esc(clean(t))+'</p>'}).join('');
     card.innerHTML=`<div class="head"><div class="num">${i+1}.</div><div><h2>${esc(p.title)}</h2><div class="meta">ARC Current 게시 ${p.date} · 태그 ${p.tags.length}개</div></div></div>
     <div class="btns"><a class="lnk" href="${EDITOR}" target="_blank" rel="noopener">에디터 열기</a><button data-act="title">제목 복사</button><button data-act="body" class="primary">본문 복사</button><button data-act="all">제목+본문 복사</button><button data-act="tags">태그 복사</button><a class="lnk" href="${p.cover}" target="_blank" rel="noopener">썸네일 열기</a><a class="lnk" href="${p.arc}" target="_blank" rel="noopener">원문 보기</a></div>
     ${refHtml}

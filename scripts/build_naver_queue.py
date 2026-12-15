@@ -80,7 +80,8 @@ def parse_draft(slug, entries):
                 continue
             m = re.match(r'^(관련 글: .+?) → 여기에 (.+?) 네이버 주소$', line)
             if m:
-                blocks.append({'t': 'ref', 'text': m.group(1), 'slug': resolve_slug(m.group(2), entries)})
+                rs = resolve_slug(m.group(2), entries)
+                blocks.append({'t': 'ref', 'text': m.group(1), 'slug': rs, 'arc': f'{SITE}/ko/posts/{rs}/' if rs else ''})
                 continue
             is_head = line.startswith('■') or (
                 len(line) <= 45 and 'http' not in line and not line.endswith(('.', '다', '요'))
