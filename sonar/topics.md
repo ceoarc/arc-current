@@ -151,3 +151,7 @@ SOH 공개 의무화가 만드는 유럽의 배터리 진단 시장
 게시일: 2026-12-11
 주소: https://current.arc.ai.kr/ko/posts/used-battery-rules-timeline-2027/
 네이버 주소: https://blog.naver.com/arccurrent/224512294952
+제주, 사용후 전기차 배터리로 가정 난방 실증…농업용 비상전원에서 주택으로
+게시일: 2026-12-18
+주소: https://current.arc.ai.kr/ko/posts/jeju-household-ess-used-ev-battery-pilot/
+네이버 주소: (미게시)
